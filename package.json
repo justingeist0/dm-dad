@@ -1,0 +1,12 @@
+{
+  "name": "dmdad-open-browsers",
+  "version": "1.0.0",
+  "description": "Opens AdsPower browser profiles full screen for DM Dad",
+  "main": "open-browsers.js",
+  "scripts": {
+    "start": "node open-browsers.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.15.0"
+  }
+}
