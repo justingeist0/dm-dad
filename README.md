@@ -1,6 +1,6 @@
 # DM Dad — Browser Launcher
 
-Opens your 4 AdsPower browser profiles full screen, ready for DM Dad to run.
+Opens your AdsPower browser profiles full screen, ready for DM Dad to run.
 
 ---
 

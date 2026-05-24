@@ -30,7 +30,8 @@ const PAUSE_BETWEEN_MINUTES  = .30;  // Wait time between closing one and openin
 
 const PROFILES_FILE    = path.join(__dirname, 'profiles.json');
 const ADSPOWER_API     = 'http://local.adspower.com:50325';
-const GRIDPANEL_REBOOT = 'https://gridpanel.net/api/reboot?token=NTgxMjgsZTIwODBkMTAtMWU2Yy00YmI2LWFjZmQtYTE5YTM4YTM3Y2M2';
+// const GRIDPANEL_REBOOT = 'https://gridpanel.net/api/reboot?token=NTgxMjgsZTIwODBkMTAtMWU2Yy00YmI2LWFjZmQtYTE5YTM4YTM3Y2M2';
+const GRIDPANEL_REBOOT = '';
 // Extra URL to call between browsers (leave blank to skip)
 // e.g. 'https://gridpanel.net/api/reboot?token=YOUR_TOKEN_HERE'
 // ─────────────────────────────────────────────────────────────────────────────
